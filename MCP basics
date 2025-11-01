@@ -50,10 +50,26 @@ MCP server writing and reading the local file. Also MCP client is connected to a
 
 
 
+
 ================
-MCP server making an API call 
-================
-crypto.py
+Hosting MCP server in a virtual machine (local and then azure cloud) and calling it via http-streamable transport instead of stdio (reference folder - http_streamable_server)
+
+1. server code is in server.py
+2. run the server via a terminal-1 => uv run server.py
+3. use mcp inspector to validate the server via terminal 2 => mcp dev server.py
+4. Put the server in a virtual machine
+habib has put the server in azure's virtual machine which i have skipped as it varies from enterprise to enterprise.
+5. connect to mcp server on azure through inspector.
+6. connect the local client to mcp server on azure.
+
+
+
+======================
+MCP Clients Deep dive
+=====================
+
+
+
 
 
 
