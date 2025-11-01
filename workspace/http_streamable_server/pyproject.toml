@@ -1,0 +1,9 @@
+[project]
+name = "http-streamable-server"
+version = "0.1.0"
+description = "This tool greets the person with a nice 'Hello' greeting."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=1.19.0",
+]

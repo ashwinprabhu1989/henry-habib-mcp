@@ -1,0 +1,68 @@
+MCP - Henry Habib
+
+Introduction ============================
+
+Lec 1 : Why does MCP exists : 
+LLMs lack interactivity with outside world
+Functions or tool calling enables LLms to interact with the outside world, transforming them into Agents !!
+But all frameworks have different "tool calling mechanism"
+There is no centralized framework.
+Many function or tool calling scripts were seperately developed to integrate with AI Agents; many not endorsed by the underlying API.
+most functions were running on servers, thereby making it impossible for LLMs to interact with your local machine. 
+
+The need : A standardized mechanism(i.e protocol) for AI systems (like LLMs, agents etc. ) to interact with external systems.
+
+
+Lec 3 : History and benefits of MCP
+
+Lec 4 : What is MCP ?
+
+
+
+
+
+==================
+first hello world program
+==================
+
+create a new directory - quickstart/helloworld
+    go to the helloworld location
+    run - python : ensures python is already installed in your machine
+    run - uv : to ensure uv is installed : uv is the package manager that mcp uses (like the pip)
+    run - uv init : initializes the contents of helloworld ready made files. 
+    run - uv venv : It will create a .venv with all the libraries required.
+    run - source .venv/bin/activate : this activates the newly created venv
+    run - uv add 'mcp[cli]' : this adds the mcp[cli] dependency into the venv
+
+    create a new file weather.py and write the server side code
+    MCP libraries - fast MCP & server 
+    
+    run the mcp server:
+    run - uv run weather.py : runs the FAST MCP server for weather but it is not interactable yet.
+
+    run - mcp dev weather.py : This runs the mcp server in dev mode and provides the inspector link to interact with the server and play around with tools, resources or prompts on your mcp server.
+
+    Next step : Connect the server to the MCP client - Claude 
+
+================
+MCP server writing and reading the local file. Also MCP client is connected to an MCP server hosted on the same machine using STDIO
+=================
+
+
+
+================
+MCP server making an API call 
+================
+crypto.py
+
+
+
+
+
+
+
+
+
+
+
+
